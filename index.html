@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Надійне страхування від 7 провідних страхових компаній України: ОСАГО, Зелена карта, туристична страховка. Швидко, вигідно, без черг!">
+    <title>Страховий агент: ОСАГО, Зелена карта, Туристична страховка</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #007BFF;
+            --accent-green: #28a745;
+            --light-gray: #f8f9fa;
+            --dark-gray: #343a40;
+            --white: #ffffff;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+        }
+        
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 25px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #e3f2fd 0%, #ffffff 100%);
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--dark-gray);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #555;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .btn:hover {
+            background-color: #0056b3;
+        }
+        
+        .btn-green {
+            background-color: var(--accent-green);
+        }
+        
+        .btn-green:hover {
+            background-color: #1e7e34;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .service-card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #e3f2fd;
+            border-radius: 50%;
+            font-size: 2rem;
+            color: var(--primary-blue);
+        }
+        
+        .service-card.green .service-icon {
+            background-color: #d4edda;
+            color: var(--accent-green);
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--dark-gray);
+        }
+        
+        .section {
+            padding: 60px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: var(--dark-gray);
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            padding: 20px;
+            background: var(--light-gray);
+            border-radius: 8px;
+        }
+        
+        .faq-question {
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--primary-blue);
+        }
+        
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: 'Roboto', sans-serif;
+        }
+        
+        .contact-info {
+            text-align: center;
+            margin: 30px 0;
+        }
+        
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        
+        .map-container {
+            height: 400px;
+            margin: 30px 0;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        footer {
+            background-color: var(--dark-gray);
+            color: var(--white);
+            padding: 30px 0;
+            text-align: center;
+        }
+        
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: var(--white);
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            margin: 15px 0;
+        }
+        
+        .footer-links li {
+            margin: 0 15px;
+        }
+        
+        .footer-links a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-blue);
+        }
+        
+        .copyright {
+            margin-top: 20px;
+            color: #aaa;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section {
+                padding: 40px 0;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#home" class="logo">Страховий Агент</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Надійне страхування від 7 провідних страхових компаній України</h1>
+            <p>Швидко, вигідно та без черг! ОСАГО, Зелена карта та туристична страховка — все в одному місці з особистим підходом.</p>
+            <a href="#contacts" class="btn">Отримати консультацію</a>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Наші послуги</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>ОСАГО (Автоцивілка)</h3>
+                    <p><strong>Переваги:</strong> Обов'язкове страхування цивільної відповідальності водія. Захищає від фінансових втрат у разі ДТП.</p>
+                    <p><strong>Чому варто обрати нас:</strong> Найкращі тарифи, миттєве оформлення, доставка поліса на домівку.</p>
+                    <p><strong>Терміни оформлення:</strong> Від 15 хвилин!</p>
+                </div>
+                <div class="service-card green">
+                    <div class="service-icon">🌍</div>
+                    <h3>Зелена карта</h3>
+                    <p><strong>Переваги:</strong> Міжнародне автострахування для поїздок за кордон. Діє в 48 країнах Європи та СНД.</p>
+                    <p><strong>Чому варто обрати нас:</strong> Конкурентні ціни, електронний поліс, підтримка 24/7 під час подорожі.</p>
+                    <p><strong>Терміни оформлення:</strong> Від 10 хвилин онлайн!</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Туристична страховка</h3>
+                    <p><strong>Переваги:</strong> Медичне страхування під час подорожей, покриття витрат на лікування, евакуацію та інші ризики.</p>
+                    <p><strong>Чому варто обрати нас:</strong> Індивідуальний підбір, покриття спортивних активностей, швидка виплата страхових випадків.</p>
+                    <p><strong>Терміни оформлення:</strong> Миттєво після оплати!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: #f8f9fa;">
+        <div class="container">
+            <h2 class="section-title">Часті запитання</h2>
+            <div class="faq-item">
+                <div class="faq-question">Чи можна оформити ОСАГО без техогляду?</div>
+                <div class="faq-answer">Так, для легкових автомобілів до 4 років техогляд не потрібен. Для старших авто потрібен дійсний діагностичний сертифікат.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Як довго чекати електронний поліс Зеленої карти?</div>
+                <div class="faq-answer">Електронний поліс надсилається на вашу електронну пошту протягом 5-10 хвилин після оплати.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Чи діє туристична страховка під час занурення з аквалангом?</div>
+                <div class="faq-answer">Так, але потрібно обов'язково вказати цей вид активності при оформленні. Ми підберемо оптимальний варіант покриття.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Чи можна змінити дані в полісі після оформлення?</div>
+                <div class="faq-answer">Так, ми допоможемо внести необхідні зміни безкоштовно протягом терміну дії поліса.</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" class="section">
+        <div class="container">
+            <h2 class="section-title">Контакти</h2>
+            <div class="contact-info">
+                <p>📞 Телефон: <a href="tel:+380688552258" style="color: var(--primary-blue); text-decoration: none;">068 855 22 58</a></p>
+                <p>✉️ Email: <a href="mailto:strahovkadp@gmail.com" style="color: var(--primary-blue); text-decoration: none;">strahovkadp@gmail.com</a></p>
+            </div>
+            
+            <div class="contact-form">
+                <form action="https://docs.google.com/forms/u/0/d/e/1FAIpQLSfYOUR_FORM_ID_HERE/formResponse" method="POST" target="_blank">
+                    <div class="form-group">
+                        <label for="name">Ваше ім'я:</label>
+                        <input type="text" id="name" name="entry.YOUR_NAME_FIELD_ID" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="entry.YOUR_PHONE_FIELD_ID" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Послуга:</label>
+                        <select id="service" name="entry.YOUR_SERVICE_FIELD_ID" required>
+                            <option value="">Оберіть послугу</option>
+                            <option value="ОСАГО">ОСАГО (Автоцивілка)</option>
+                            <option value="Зелена карта">Зелена карта</option>
+                            <option value="Туристична страховка">Туристична страховка</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Повідомлення:</label>
+                        <textarea id="message" name="entry.YOUR_MESSAGE_FIELD_ID" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Надіслати заявку</button>
+                </form>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.1234567890123!2d30.523456789012345!3d50.45678901234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTDCsDI3JzI0LjQiTiAzMMKwMzEnMjQuNCJF!5e0!3m2!1suk!2sua!4v1600000000000!5m2!1suk!2sua" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Страховий Агент</div>
+                <ul class="footer-links">
+                    <li><a href="#home">Головна</a></li>
+                    <li><a href="#services">Послуги</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+                <div class="copyright">
+                    &copy; 2024 Страховий Агент. Всі права захищені.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
